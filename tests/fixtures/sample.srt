@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:03,000
+Alice: We will ship in Q2.
+
+2
+00:00:03,500 --> 00:00:06,000
+Bob: I'll write the runbook by Friday.
+
+3
+00:00:06,500 --> 00:00:08,500
+Who owns staging credentials?

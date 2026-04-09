@@ -1,0 +1,4 @@
+Alice: Thanks everyone for joining.
+Bob: We should move the launch to next Friday.
+Carol: Agreed, and I'll update the checklist.
+What should we do about rollback if the deploy fails?
