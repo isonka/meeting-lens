@@ -129,8 +129,3 @@ asyncio.run(run())
 2. Create a virtual environment and install dev dependencies.
 3. Run tests with `pytest`.
 4. Open a PR with clear commit messages and test notes.
-
-## Related
-
-- [context-trimmer](https://github.com/search?q=context-trimmer)
-- [mobile-context-trimmer](https://github.com/search?q=mobile-context-trimmer)
