@@ -9,11 +9,16 @@ description = "CLI and library for extracting structured meeting summaries from 
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Meeting Lens Contributors" }]
+authors = [{ name = "isonka" }]
 dependencies = [
   "click>=8.1",
   "pydantic>=2.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/isonka/meeting-lens"
+Repository = "https://github.com/isonka/meeting-lens"
+"Bug Tracker" = "https://github.com/isonka/meeting-lens/issues"
 
 [project.optional-dependencies]
 openai = ["openai>=1.0"]

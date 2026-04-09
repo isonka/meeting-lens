@@ -1,5 +1,9 @@
 # meeting-lens
 
+[![PyPI](https://img.shields.io/pypi/v/meeting-lens.svg)](https://pypi.org/project/meeting-lens/)
+[![Python](https://img.shields.io/pypi/pyversions/meeting-lens.svg)](https://pypi.org/project/meeting-lens/)
+[![Tests](https://github.com/isonka/meeting-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/isonka/meeting-lens/actions/workflows/tests.yml)
+
 `meeting-lens` is a Python CLI and library that turns raw meeting transcripts into structured summaries: decisions, action items, open questions, and sentiment.
 
 ## Why this exists
@@ -129,3 +133,25 @@ asyncio.run(run())
 2. Create a virtual environment and install dev dependencies.
 3. Run tests with `pytest`.
 4. Open a PR with clear commit messages and test notes.
+
+## Publishing (maintainers)
+
+`meeting-lens` is published to PyPI using standard Python packaging flow:
+
+```bash
+python -m pip install --upgrade build twine
+python -m build
+twine check dist/*
+twine upload dist/*
+```
+
+Notes:
+
+- Set `TWINE_USERNAME=__token__`
+- Set `TWINE_PASSWORD` to your PyPI API token
+- Always bump `version` in `pyproject.toml` before upload
+
+## Related
+
+- [context-trimmer](https://github.com/isonka/context-trimmer)
+- [mobile-context-trimmer](https://github.com/isonka/mobile-context-trimmer)
